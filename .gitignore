@@ -7,3 +7,6 @@
 # Python caches
 __pycache__/
 *.pyc__pycache__/
+
+# DeepSig RadioML datasets (re-download from deepsig.ai)
+data/radioml/
